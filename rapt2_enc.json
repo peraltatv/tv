@@ -1,28 +1,37 @@
 [
   {
-    "name": "🇦🇷ARGENTINA🇦🇷 raptor test",
+    "name": "🇦🇷ARGENTINA🇦🇷 raptor vip",
     "mode": false,
     "lista": [
       {
-        "name": "ESPN PREMIUM test",
+        "name": "ESPN PREMIUM vip",
         "ico": "http://br2.vrx-plus.es/img/espnpremium.png",
-        "uri": "iHB4I6Ivj4ymS32vT4vHlAFv/zLtXjwjIqKztBKT9PKH61O/81IWF0LsQH5AbtntVLnLaA+Nli8E16oVHB3I81edNGtBrqO7rD1C6UIcTKMf/U9ETigfloHgHJdVINrZCJ25MMmLTr+fEPSd5qlU2Bz2CajK/CZdO68C2y+7YNyVzfAV3+1hrcawvd7bMV3Z/PnvIcZEgPm8EJTj+6aO9bclUGcrCjq1lKo4oNcDw1xY+w9F++jPP+sIjry3aNRCicTzAUPgPBrCMz/YnJKAXv3KTwdHu8p7kndvqq6nedCKjJQMVDQCpO65TgBCMwMrEgI58TndC2yuONwoYGSR9vYuambAKnaAiKVX2tYA34XDvH7JUPpmij9iKu9K8xqHTVz3A9xIZRpBe2W1vXtfo4y2xg/ygpLwTmBwJNE/u9khV+OuqU04hN2UIct0/pxrs95ynwwXvQuhsyaB1YYTrfVgkIhWp70Ox0tHa/q5juLRBZbdbL2yvLqu5H1Uqnj1zvJO5Y+3GsS2DLwb70TMP8OetvycjeExkbvDaO6jiO9FncnAgz1GPvNhtwBe0+JnPismxhaqHI6Ko8blxFVynmTZG+EYdHKmXMYaf4xVO2UEIsj9BLEw/SzV/QfC/wgr1jqbY35dHjQ65yhP2g6rZ91p6VDnAydJZk8ve1TRP70r+qrirLd1CU2kFcmhouLfdgZ8AESUbyztuw9xr7Jg3/Dw4Uj1QHiDgtpGrG2zGLh6wdbvKApOsbhN9XdG5eIT",
+        "uri": "iHB4I6Ivj4ymS32vT4vHlAFv/zLtXjwjIqKztBKT9PKH61O/81IWF0LsQH5AbtntVLnLaA+Nli8E16oVHB3I81edNGtBrqO7rD1C6UIcTKMf/U9ETigfloHgHJdVINrZrnVjWM9iJ6Khaug3AMLAdLMHhiFOIuEwpwA4sYMdW4rJHEbFcinVGyUljs+eq4gl9r4azpFqG9gJh9ItX98bGy6oLxuMm9He1jx6ZM8XTrOx3zVgNQUYMGsXo7jUw18JnA8KFGaoax0SuwB/3BHtVpBfDqlyayko19NPqoiaTMr5qqTwFIudkc6UG7Zn7MQL4AzW2w9ZTTTFtrBeJZhXtmvHDTw2hPzG3KCQiE55jzBqhjB2a+AeI+g20e9XvE/8Nohrx7UdDf9unC0zyfJt7OeN1wCXatKbLcGrBoEpWhJ6jJF5YUU+cAbx4896as5aqhMuV9wLp8bTBCwSY4+Ytk/Y1ooLVixOTVbpa8isn4nIdem6LtdUrCEXvjErXC8nouYLGP+234klYLdwkFyoNFbx0PmOslZBXMi3SiaHL0lCsCHXqJ8pA7CwSvVg5yHOt9sS+4VP8SgvtgJS87kjp8hsXC3pU+nwqbz07MyQWFgarK4LV6fC4mDX0k4DYTIdkuLNS8CdcJGxtioCO7VRrbUAMo7m0bAem0jPtFMMTCfzUjv57aEu1HLgyPCpva1ZEH56BmgVSTolE5MsKCJzyXL/f9b1Re2LDGjBP8w8G1wtGa9DvtEg21ZtAP5i49q1",
         "drm_scheme": "clearkey",
         "drm_license_url": "j4lmpYYyTI3l/N1d55hTF7S8rrnEC2ga+WLkjFzYpZOiZ/URsAwd19hPkTLT49zXNt4rl7hn0zXUWJm9g+6yKw==",
         "headers": "OD6Hv8UAhoMLcfwwKsyqaxYr7ciVR2mE0TUknCIH0hln6jRO5fbzvjGpnPACXqN5HOEr0gytVeYpxJGLgzxmknwYD0NosXWFccDO2VULe6NoPlEkIva8UPJxzpT460lbKvCZGOYS4qRgteg+jCv5d/pDUZkW5JaBNTMYahn4h1Je7F5fcy+TZGfo/4AScYeEyE/+/tZ18TJ7VKgtyRYRff//EUgT1GVeEX818owPupzqayfBgb5ihzMRirh+WA2hKSuuCVely9s4clG5DX6jZXT9kXft+Uvej7iOaGo6eC0="
       },
       {
-        "name": "TNT SPORTS",
+        "name": "TNT SPORTS vip",
         "ico": "http://br2.vrx-plus.es/img/tnt_sports_2024.png",
-        "uri": "iHB4I6Ivj4ymS32vT4vHlAFv/zLtXjwjIqKztBKT9PKH61O/81IWF0LsQH5AbtntVLnLaA+Nli8E16oVHB3I81edNGtBrqO7rD1C6UIcTKMf/U9ETigfloHgHJdVINrZCJ25MMmLTr+fEPSd5qlU2Bz2CajK/CZdO68C2y+7YNyVzfAV3+1hrcawvd7bMV3Z/PnvIcZEgPm8EJTj+6aO9bclUGcrCjq1lKo4oNcDw1xY+w9F++jPP+sIjry3aNRCicTzAUPgPBrCMz/YnJKAXv3KTwdHu8p7kndvqq6nedCKjJQMVDQCpO65TgBCMwMrEgI58TndC2yuONwoYGSR9vYuambAKnaAiKVX2tYA34XDvH7JUPpmij9iKu9K8xqHTVz3A9xIZRpBe2W1vXtfo4y2xg/ygpLwTmBwJNE/u9khV+OuqU04hN2UIct0/pxrs95ynwwXvQuhsyaB1YYTrfVgkIhWp70Ox0tHa/q5juLRBZbdbL2yvLqu5H1Uqnj1zvJO5Y+3GsS2DLwb70TMP8OetvycjeExkbvDaO6jiO9FncnAgz1GPvNhtwBe0+JnPismxhaqHI6Ko8blxFVynmTZG+EYdHKmXMYaf4xVO2UEIsj9BLEw/SzV/QfC/wgr1jqbY35dHjQ65yhP2g6rZ9vvDbg9EJ8cYHdM71WUmy3oENrkE8Lwa85+FLbFWfujEpEmuONT4cmcR7TTXCmpKNdtwJdkxWmzYIOrZgnPN5g=",
+        "uri": "iHB4I6Ivj4ymS32vT4vHlAFv/zLtXjwjIqKztBKT9PKH61O/81IWF0LsQH5AbtntVLnLaA+Nli8E16oVHB3I81edNGtBrqO7rD1C6UIcTKMf/U9ETigfloHgHJdVINrZrnVjWM9iJ6Khaug3AMLAdLMHhiFOIuEwpwA4sYMdW4rJHEbFcinVGyUljs+eq4gl9r4azpFqG9gJh9ItX98bGy6oLxuMm9He1jx6ZM8XTrOx3zVgNQUYMGsXo7jUw18JnA8KFGaoax0SuwB/3BHtVpBfDqlyayko19NPqoiaTMr5qqTwFIudkc6UG7Zn7MQL4AzW2w9ZTTTFtrBeJZhXtmvHDTw2hPzG3KCQiE55jzBqhjB2a+AeI+g20e9XvE/8Nohrx7UdDf9unC0zyfJt7OeN1wCXatKbLcGrBoEpWhJ6jJF5YUU+cAbx4896as5aqhMuV9wLp8bTBCwSY4+Ytk/Y1ooLVixOTVbpa8isn4nIdem6LtdUrCEXvjErXC8nouYLGP+234klYLdwkFyoNFbx0PmOslZBXMi3SiaHL0lCsCHXqJ8pA7CwSvVg5yHOt9sS+4VP8SgvtgJS87kjp8hsXC3pU+nwqbz07MyQWFgarK4LV6fC4mDX0k4DYTIdkuLNS8CdcJGxtioCO7VRre7XR9XNQ9lY1CU0rV59o7cp/oVlogdMndY7LQQpUmER/aQpE7UMYDSTX8fT5IW1gbtNyfzcDzVWZa5POcG8+4A=",
         "drm_scheme": "clearkey",
         "drm_license_url": "j4lmpYYyTI3l/N1d55hTF5gINhzTgWg2rJp18b0tImuvDk3Htl2CCQ3smP+XHNCL",
         "headers": "OD6Hv8UAhoMLcfwwKsyqaxYr7ciVR2mE0TUknCIH0hln6jRO5fbzvjGpnPACXqN5HOEr0gytVeYpxJGLgzxmknwYD0NosXWFccDO2VULe6NoPlEkIva8UPJxzpT460lbKvCZGOYS4qRgteg+jCv5d/pDUZkW5JaBNTMYahn4h1Je7F5fcy+TZGfo/4AScYeEyE/+/tZ18TJ7VKgtyRYRff//EUgT1GVeEX818owPupzqayfBgb5ihzMRirh+WA2hKSuuCVely9s4clG5DX6jZXT9kXft+Uvej7iOaGo6eC0="
       },
       {
+        "name": "TNT Sports DTVGO",
+        "ico": "http://br.maxvps.top/images/tnt_sports_premium.png",
+        "uri": "2K/076vwJLUVwErTbtxucpzhrEZrThMDMWLU53rMquRl0aBDqqiabbTMAVU2aCVn46IRwWzihOBl3xIB7gDW7/9/jZvjEPcuJMkJgrmyCJM=",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "s0C2+iqKrQNEuASr2OM46gtV0tW02lgdhq1r7gKSfno9N2sEv/tnoHpM43/Wow8KPWqtY0BEeyNqjPtQmV+ZsuN+e0pxBbYEq1v29E2C7GqoermQJYpCYPWXslbftreo",
+        "cookie": "9OnlN2DyCYmRbpzW8SuNNR/wWBrQ2OoiV2Rzi+UPG4wAY3nQQzxkPXxE2Zxs73sE",
+        "headers": "OD6Hv8UAhoMLcfwwKsyqaxERbB7CesfQC+vdMvqTXyYFEm9PY8Z5wRKXiarNli9GZsmT9zcFn/2hWYXlQbf8/+iZNo2XSCV8qzm11A9+EvLSGH488jyjS1sxwwYtnaIR+o1yyIbfMAjKIZgtwWkP8Zu2I6UMPiFoRaVZPeG+P2ot+vS6Fc14yDGeg0tqtkVrLYKArSlmmUXOHonPkM2ry7mDKRF4te8qwmpl90REE5JHa8HwQM4QUwSBlHqftfKMUS1tjqN5Hyt4iNJlFDejNQ=="
+      },
+      {
         "name": "MIX TV",
         "ico": "http://br2.vrx-plus.es/img/MIX-TV.png",
-        "uri": "RiRf92WIUAIWWKUaXtnFjxisz2E7rfFe3fHcpf7twXDwQb1rm/ojXQsQFE/Hzy0WAj+u07wFnKdTCFG5wdy7YPLtT9LCnPs40DhDoUUwji8=",
+        "uri": "Vtng4S4s80Hb8Wm5CWYS8nAJ0smn+mGuVpuXPQTDaQeN6Ppq57NxpuJz9rxOKJH+VOwYRdw/dBTTurj+Qb8BY6aNAjBco26pjCPVwVNX7QE=",
         "drm_scheme": "clearkey",
         "drm_license_url": "j4lmpYYyTI3l/N1d55hTFzNj+AtBzGQUday5a2q2WHyzhacaT35UfoG1hPh9X+if",
         "location_url": "wQEjOvpgMosB141ADsr5n6RlI89/DYTau1t7QRMR9CU1o/lGyX592YE+3W2rpPfWfmQIHfBtbMYXeSiIJqcnnfwHxRoUY13k4DKy1HVNUUJ5zAjaduJfaUypnkJFDaHh",
